@@ -13,6 +13,7 @@ I build AI systems that leave the notebook: a **computer-vision monitoring syste
 
 | Project | What it does | Highlights |
 |---|---|---|
+| [**TalentFlow AI Orchestrator**](https://github.com/mohamed300atef-tech/talentflow-agentic-orchestrator) · [**live demo**](https://mohamed300atef-tech.github.io/talentflow-agentic-orchestrator/) | Multi-agent system that advises, grades untrusted Python and matches candidates to employers | LangGraph supervisor + 3 workers · agentic RAG · 3-layer sandbox · human approval gate · CI on Python 3.11–3.13 |
 | [**Arabic Handwriting Recognition**](https://github.com/mohamed300atef-tech/arabic-handwriting-ocr) · [**live demo**](https://mohamedatefelsayed.vercel.app/en/lab#handwriting) | Draw an Arabic letter, a CNN reads it in your browser | PyTorch CNN · 97% on unseen writers · custom TypeScript inference |
 | [**Industrial Anomaly Detection**](https://github.com/mohamed300atef-tech/industrial-anomaly-detection) · [**live demo**](https://mohamedatefelsayed.vercel.app/en/lab#anomaly) | Catches a failing machine from one temperature sensor | PyTorch autoencoder · 3 of 4 incidents caught, one 10.9 h early · runs in the browser |
 | [**Restricted-Zone Monitor**](https://github.com/mohamed300atef-tech/browser-zone-monitor) · [**live demo**](https://mohamedatefelsayed.vercel.app/en/lab#zone) | Counts people inside a zone you draw, on your own camera | Object detection · ONNX Runtime Web · WebAssembly · 100% on-device |
@@ -25,11 +26,11 @@ I build AI systems that leave the notebook: a **computer-vision monitoring syste
 | [**Quantum Machine Learning**](https://github.com/mohamed300atef-tech/quantum-ml-classifier) | Quantum vs classical classifiers, head-to-head | PennyLane · variational circuit · quantum-kernel SVM · 100× faster simulation |
 | [**Energy Demand Forecasting**](https://github.com/mohamed300atef-tech/energy-demand-forecasting) | 7-day forecast of Germany's electricity demand | LightGBM · holidays · walk-forward backtest |
 
-**Also built:** a Smart Surveillance System for a steel factory (YOLO + ByteTrack + LLaVA), and a four-agent LangGraph study planner.
+**Also built:** a Smart Surveillance System for a steel factory (YOLO + ByteTrack + LLaVA), a synthetic digital twin of two districts of Egypt's New Administrative Capital (co-simulated power, water, cooling and transport with multi-agent incident investigation), and a four-agent LangGraph study planner.
 
 ### 🧰 Toolbox
 **ML / DL:** Python · PyTorch · TensorFlow · scikit-learn · XGBoost · LightGBM · SHAP
-**GenAI:** LLMs · RAG · LangChain · LangGraph · Hugging Face · embeddings · vector DBs
+**GenAI:** LLMs · RAG · LangChain · LangGraph · multi-agent systems · human-in-the-loop · Hugging Face · embeddings · vector DBs
 **Computer vision:** YOLO · OpenCV · ByteTrack · LLaVA
 **Engineering:** FastAPI · Docker · PostgreSQL · AWS · Git · MLOps
 
